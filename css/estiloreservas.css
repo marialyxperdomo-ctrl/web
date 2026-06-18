@@ -1,0 +1,254 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f5f5f5;
+}
+
+/* ENCABEZADO */
+header{
+    width: 100%;
+    background: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px 0;
+}
+
+/* LOGO */
+.logo-header{
+    width: 450px; /* Ajusta el tamaño */
+    max-width: 90%;
+    height: auto;
+    display: block;
+}
+
+/* MENU */
+
+nav{
+    background:#11141b;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    justify-content:center;
+}
+
+nav li{
+    padding:15px 30px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+.qr-container{
+    text-align: center;
+}
+
+.qr-container img{
+    width: 250px; /* Ajusta el tamaño */
+    max-width: 100%;
+}
+
+
+
+/* ==========================
+   FOOTER
+========================== */
+
+.footer{
+    width:100%;
+    background:#fff;
+}
+
+/* BLOQUE NEGRO SUPERIOR */
+
+.beneficios{
+    background:#1d1d1d;
+    display:flex;
+    justify-content:space-around;
+    align-items:flex-start;
+    flex-wrap:wrap;
+    padding:25px 20px;
+}
+
+.beneficio{
+    width:180px;
+    text-align:center;
+}
+
+.beneficio img{
+    width:70px;
+    height:50px;
+    object-fit:contain;
+    margin-bottom:10px;
+}
+
+.beneficio h4{
+    color:#fff;
+    font-size:13px;
+    margin-bottom:10px;
+    text-transform:uppercase;
+}
+
+.beneficio p{
+    color:#d8d8d8;
+    font-size:12px;
+    line-height:1.4;
+}
+
+/* PARTE INFERIOR */
+
+.footer-inferior{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 10px;
+    flex-wrap:wrap;
+}
+
+.datos-contacto{
+    color:#76c87c;
+    font-size:18px;
+    font-weight:bold;
+}
+
+.datos-contacto p{
+    margin:3px 0;
+}
+
+/* REDES */
+
+.redes{
+    display:flex;
+    gap:10px;
+}
+
+.redes a img{
+    width:36px;
+    height:36px;
+    transition:.3s;
+}
+
+.redes a img:hover{
+    transform:scale(1.1);
+}
+
+
+/* CHAT BOX FLOTANTE */
+#chat-form{
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    width: 65px;
+    height: 65px;
+    background: #000;
+    border-radius: 50%;
+    overflow: hidden;
+    transition: all 0.4s ease;
+    z-index: 9999;
+    cursor: pointer;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.4);
+}
+
+/* Icono */
+#chat-form::before{
+    content: "💬";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 30px;
+    color: #fff;
+}
+
+/* Al pasar el mouse se abre */
+#chat-form:hover{
+    width: 350px;
+    height: 450px;
+    border-radius: 15px;
+    background: #fff;
+    padding: 20px;
+    cursor: default;
+}
+
+/* Oculta el icono cuando se abre */
+#chat-form:hover::before{
+    display: none;
+}
+
+/* Contenido oculto inicialmente */
+#chat-form h3,
+#chat-form label,
+#chat-form select,
+#chat-form button,
+#chat-form #respuesta{
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.3s ease;
+}
+
+/* Muestra el contenido al abrir */
+#chat-form:hover h3,
+#chat-form:hover label,
+#chat-form:hover select,
+#chat-form:hover button,
+#chat-form:hover #respuesta{
+    opacity: 1;
+    visibility: visible;
+}
+
+/* Título */
+#chat-form h3{
+    color: #000;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+/* Select */
+#chat-form select{
+    width: 100%;
+    padding: 10px;
+    border: 2px solid #000;
+    border-radius: 8px;
+    margin-top: 10px;
+    margin-bottom: 15px;
+    background: #fff;
+    color: #000;
+}
+
+/* Botón */
+#chat-form button{
+    width: 100%;
+    padding: 12px;
+    background: #000;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+#chat-form button:hover{
+    background: #333;
+}
+
+/* Respuesta */
+#respuesta{
+    margin-top: 15px;
+    padding: 10px;
+    border: 1px solid #000;
+    border-radius: 8px;
+    background: #f5f5f5;
+    color: #000;
+    max-height: 150px;
+    overflow-y: auto;
+}
